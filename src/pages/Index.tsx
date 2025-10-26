@@ -38,31 +38,37 @@ const Index = () => {
       icon: Bot,
       title: "AI Agents System",
       description: "Chatbot cerdas yang memahami konteks project-mu. Tanya apapun, AI akan bantu!",
+      comingSoon: false,
     },
     {
       icon: LayoutDashboard,
       title: "Visual Roadmap Board",
       description: "Canvas interaktif ala Figma. Drag, drop, connect - struktur thesis jadi jelas!",
+      comingSoon: false,
     },
     {
       icon: Brain,
       title: "RAG Context Understanding",
       description: "AI pahami seluruh project-mu dengan vector search. Saran jadi lebih relevan!",
+      comingSoon: false,
     },
     {
       icon: Download,
       title: "Export Anywhere",
       description: "Download roadmap sebagai JSON atau Markdown. Share ke dosen? Easy!",
+      comingSoon: false,
     },
     {
       icon: RefreshCw,
       title: "Real-time Progress",
       description: "Track kemajuan otomatis. Centang substep → step done → phase complete!",
+      comingSoon: false,
     },
     {
       icon: Target,
       title: "Smart Suggestions",
       description: "AI suggest missing steps, resources, dan timeline realistis. No more bingung!",
+      comingSoon: true,
     },
   ];
 
@@ -237,6 +243,11 @@ const Index = () => {
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <div className="relative bg-white/70 backdrop-blur-lg rounded-2xl p-6 border border-white/20 shadow-lg hover:shadow-xl transition-all h-full hover:-translate-y-1">
+                  {feature.comingSoon && (
+                    <div className="absolute -top-2 -right-2 px-3 py-1 bg-yellow-400 text-yellow-900 text-xs font-semibold rounded-full">
+                      Coming Soon
+                    </div>
+                  )}
                   <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
                     <feature.icon className="h-6 w-6 text-primary" />
                   </div>

@@ -74,11 +74,14 @@ const Features = () => {
                         </div>
                       </div>
                       <div className="flex items-start gap-3">
-                        <div className="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 mt-1">
-                          <span className="text-primary text-sm">✓</span>
+                        <div className="w-6 h-6 rounded-full bg-gray-200 flex items-center justify-center flex-shrink-0 mt-1">
+                          <span className="text-gray-400 text-sm">🚧</span>
                         </div>
                         <div>
-                          <h3 className="font-semibold">Smart Suggestions</h3>
+                          <h3 className="font-semibold flex items-center gap-2">
+                            Smart Suggestions 
+                            <span className="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded-full">Coming Soon</span>
+                          </h3>
                           <p className="text-sm text-muted-foreground">AI suggest missing steps, resources, dan timeline realistis</p>
                         </div>
                       </div>

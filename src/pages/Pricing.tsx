@@ -36,7 +36,7 @@ const Pricing = () => {
       subtitle: "Cloud Hosted",
       price: billingCycle === "monthly" ? "$9" : "$7.20",
       period: billingCycle === "monthly" ? "/month" : "/month",
-      badge: "☁️ No Setup",
+      badge: "🚧 Coming Soon",
       description: "Cloud hosting tanpa setup",
       features: [
         "Everything in FREE, plus:",
@@ -49,16 +49,17 @@ const Pricing = () => {
         "Email support",
         "1000 API requests/month"
       ],
-      cta: "Start Free Trial",
+      cta: "Coming Soon",
       ctaIcon: null,
-      highlight: false
+      highlight: false,
+      disabled: true
     },
     {
       name: "PRO",
       subtitle: "Cloud Hosted",
       price: billingCycle === "monthly" ? "$29" : "$23.20",
       period: billingCycle === "monthly" ? "/month" : "/month",
-      badge: "🔥 Best Value",
+      badge: "🚧 Coming Soon",
       description: "Untuk teams dan power users",
       features: [
         "Everything in STARTER, plus:",
@@ -71,16 +72,17 @@ const Pricing = () => {
         "Custom domain",
         "Advanced analytics"
       ],
-      cta: "Start Free Trial",
+      cta: "Coming Soon",
       ctaIcon: null,
-      highlight: false
+      highlight: false,
+      disabled: true
     },
     {
       name: "ENTERPRISE",
       subtitle: "Custom",
       price: "Contact Us",
       period: "",
-      badge: "🏢 Custom",
+      badge: "🚧 Coming Soon",
       description: "Untuk universities & institutions",
       features: [
         "Everything in PRO, plus:",
@@ -93,9 +95,10 @@ const Pricing = () => {
         "White-label solution",
         "Training & onboarding"
       ],
-      cta: "Contact Sales",
-      ctaIcon: <Mail className="h-4 w-4" />,
-      highlight: false
+      cta: "Coming Soon",
+      ctaIcon: null,
+      highlight: false,
+      disabled: true
     }
   ];
 
@@ -186,6 +189,7 @@ const Pricing = () => {
                 }`}
                 variant={tier.highlight ? "default" : "outline"}
                 onClick={() => tier.link && window.open(tier.link, "_blank")}
+                disabled={tier.disabled}
               >
                 {tier.ctaIcon && <span className="mr-2">{tier.ctaIcon}</span>}
                 {tier.cta}
